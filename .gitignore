@@ -1,0 +1,62 @@
+# Laravel
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/storage/app/public
+/storage/logs/*.log
+/storage/framework/cache/data
+/storage/framework/sessions
+/storage/framework/views/*.php
+/storage/framework/testing
+/bootstrap/cache/*.php
+.env
+.env.*
+!.env.example
+.phpunit.result.cache
+.phpunit.cache
+Homestead.json
+Homestead.yaml
+
+# Composer
+auth.json
+
+# NPM / Node
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Vite / Mix
+/public/hot
+/public/build
+/public/mix-manifest.json
+/public/js/*.map
+/public/css/*.map
+
+# Docker / Sail
+docker-compose.override.yml
+docker-compose.local.yml
+/.docker
+/.docker-compose
+/.sail
+sail
+.env.sail
+docker/*.log
+
+# React specific
+*.log
+*.cache
+*.DS_Store
+
+# IDE
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.zed
+
+# Misc
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
